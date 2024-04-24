@@ -1,7 +1,7 @@
 Welcome to the vscodemob wiki!
 
 We are a small team, that wants to make it easier for teams to collaborate, using mob programming augmented by AI. 
-See more on OurProject
+See more on OurProject [[Our Project|ourProject]]
 
 Since it's VSCODE DEV DAY at the moment, here's our guess at the schedule - UK Times. 
 The schedule is changing, with a new Python/Django session by Dawn. 
