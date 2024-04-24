@@ -14,3 +14,5 @@ https://www.youtube.com/watch?v=iCDfAC4f25w VSCode Dev Day live link.
 
 RAG on postgres database. 
 vector postgres
+
+Slides: aka.ms/rag-postgres-slides
