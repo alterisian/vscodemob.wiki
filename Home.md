@@ -14,12 +14,13 @@ The schedule is changing, with a new Python/Django session by Dawn.
 | 1  | Welcome to VS Code Day 2024 with Gwyneth Peña-Siguenza and Reynald Adolphe | 18:00          | 18:00        |
 | 2  | Dawn - Python / Django + Copilot                                         | 19:05          | 19:05        |
 | 3  | Generating Synthetic Datasets with GitHub Copilot with Alfredo Deza      | 19:45          | 19:45        |
-| 4  | Real World Development with VS Code and C# with Scott Hanselman and Leslie Richardson | 20:05          | 20:35        |
-| 5  | Building a RAG-powered AI chat app with Python and VS Code with Pamela Fox | 20:25          | 20:55        |
-| 6  | Beyond the Editor: Tips to get the Most out of GitHub Copilot with Kedasha Kerr | 20:45          | 21:15        |
-| 7  | LangChain Examples with Azure OpenAI Service + VS Code with Rishab Kumar | 21:05          | 21:35        |
-| 8  | AI Made Clear: Practical AI Coding Sessions in VS Code with Bruno Capuano | 21:25          | 21:55        |
-| 9  | Asking Copilot about your workspace with Matt Bierner                     | 21:45          | 22:15        |
+| 4  | Real World Development with VS Code and C# with Scott Hanselman and Leslie Richardson | 20:22          | 20:22        |
+| 5  | Building a RAG-powered AI chat app with Python and VS Code with Pamela Fox | 20:42          | 21:12        |
+| 6  | Beyond the Editor: Tips to get the Most out of GitHub Copilot with Kedasha Kerr | 21:02          | 21:32        |
+| 7  | LangChain Examples with Azure OpenAI Service + VS Code with Rishab Kumar | 21:22          | 21:52        |
+| 8  | AI Made Clear: Practical AI Coding Sessions in VS Code with Bruno Capuano | 21:42          | 22:12        |
+| 9  | Asking Copilot about your workspace with Matt Bierner                     | 22:02          | 22:32        |
+
 
 
 
