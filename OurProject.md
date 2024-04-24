@@ -10,4 +10,4 @@
 Is it similar to pair-programming? YES, but for the whole team :)
 
 Want to join the project?
-Currently, the 4 first people are all equals, and we're trying to figure out the vision and build a basic extension, with just 2 hours a week. Others are also welcome. Just message one of the FirstFour. 
+Currently, the 4 first people are all equals, and we're trying to figure out the vision and build a basic extension, with just 2 hours a week. Others are also welcome. Just message one of the [[First Four|firstFour]]. 
